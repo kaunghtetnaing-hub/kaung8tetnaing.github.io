@@ -110,7 +110,7 @@
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"></path></svg>
           Export index.html
         </button>
-        <button style="display:none;" onclick="toggleEditMode()" class="px-3 py-1.5 rounded-xl bg-surface text-cinnamon font-bold hover:bg-cream transition text-xs">
+        <button onclick="toggleEditMode()" class="px-3 py-1.5 rounded-xl bg-surface text-cinnamon font-bold hover:bg-cream transition text-xs">
           Done
         </button>
       </div>
@@ -143,7 +143,7 @@
 
       <!-- Unobtrusive Owner Edit Toggle -->
       <div class="flex items-center gap-2">
-        <button id="edit-mode-btn" onclick="toggleEditMode()" title="Toggle Owner Edit Mode" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold border border-cinnamon/15 bg-surface hover:bg-cinnamon/5 text-mutedBrown hover:text-cinnamon transition">
+        <button style="display:none;" id="edit-mode-btn" onclick="toggleEditMode()" title="Toggle Owner Edit Mode" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold border border-cinnamon/15 bg-surface hover:bg-cinnamon/5 text-mutedBrown hover:text-cinnamon transition">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z"></path></svg>
           <span>Owner Edit</span>
         </button>
